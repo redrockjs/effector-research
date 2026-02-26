@@ -8,7 +8,7 @@ function Header() {
       <nav className={s.Nav}>
         <ul className={s.NavList}>
           {router.map(({ path, name }) => (
-            <Link to={path}>
+            <Link to={path} key={name}>
               <li className={s.NavItem}>{name}</li>
             </Link>
           ))}
