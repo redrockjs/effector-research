@@ -1,0 +1,54 @@
+.Heading {
+    margin: 0;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+}
+
+/* ===== Sizes ===== */
+
+.Heading--xl {
+    font-size: 48px;
+}
+
+.Heading--lg {
+    font-size: 36px;
+}
+
+.Heading--md {
+    font-size: 28px;
+}
+
+.Heading--sm {
+    font-size: 20px;
+}
+
+/* ===== Variants ===== */
+
+.Heading--default {
+    color: #111;
+}
+
+.Heading--muted {
+    color: #6b7280;
+}
+
+.Heading--gradient {
+    background: linear-gradient(90deg, #6366f1, #8b5cf6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* ===== Alignment ===== */
+
+.Heading--left {
+    text-align: left;
+}
+
+.Heading--center {
+    text-align: center;
+}
+
+.Heading--right {
+    text-align: right;
+}

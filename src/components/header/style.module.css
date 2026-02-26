@@ -1,0 +1,31 @@
+.Header {
+  margin-bottom: 1rem;
+}
+
+.Nav {
+  background: #eeeeee;
+  width: max-content;
+  padding: 0.2rem 2rem;
+  border-radius: 1rem;
+}
+.NavList {
+  display: flex;
+  flex-direction: row;
+  justify-items: center;
+  align-items: center;
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.NavItem {
+  font-size: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.NavItem:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
